@@ -71,8 +71,6 @@ The full run is computationally expensive: MLFRC1 reached the **2,000-second lim
 
 Cost is the unweighted mean of `economic_cost - emergency_reserve_cost` over the six independent 24-hour cases; models without the emergency-cost term use zero for that subtraction. Reserve is the mean over 144 hourly records per method. Time is the mean optimizer-call wall time, excluding model construction and export.
 
-`OPTIMAL` means the configured relative gap/tolerances were met. SCUC uses a 0.01% target gap; the other methods use 1%. MLFRC1's maximum final gap was **3.390%**, so its archive contains time-limited incumbents rather than solutions meeting the 1% target. Timings are historical observations, not a guarantee of identical runtime on another machine.
-
 ## Contents
 
 ```text
