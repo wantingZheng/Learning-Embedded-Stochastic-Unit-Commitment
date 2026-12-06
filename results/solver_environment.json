@@ -1,0 +1,18 @@
+{
+  "cpu": "Intel Core i7-10750H @ 2.60 GHz",
+  "physical_cores": 6,
+  "logical_processors": 12,
+  "installed_memory_gib": 16,
+  "operating_system": "Windows 11 64-bit, build 26200",
+  "python": "3.13.5",
+  "gurobi": "13.0.3",
+  "numpy": "2.1.3",
+  "pandas": "2.2.3",
+  "openpyxl": "3.1.5",
+  "matlab_used_for_this_optimization_run": false,
+  "threads_parameter": 0,
+  "actual_threads": 12,
+  "benchmark_started": "2026-11-30T23:35:18+08:00",
+  "benchmark_finished": "2026-12-01T03:17:33+08:00",
+  "hardware_note": "Installed RAM, not a measured peak-memory consumption."
+}

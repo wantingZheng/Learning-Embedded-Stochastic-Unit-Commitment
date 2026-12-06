@@ -1,0 +1,80 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov 30 23:35:30 2026
+
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+TimeLimit  120
+LogToConsole  0
+
+Optimize a model with 3338 rows, 1753 columns and 10450 nonzeros (Min)
+Model fingerprint: 0x3700ce46
+Model has 792 linear objective coefficients
+Variable types: 1321 continuous, 432 integer (432 binary)
+Coefficient statistics:
+  Matrix range     [1e-01, 2e+02]
+  Objective range  [1e+00, 1e+06]
+  Bounds range     [1e+00, 3e+02]
+  RHS range        [1e+00, 2e+02]
+
+Presolve removed 1201 rows and 803 columns
+Presolve time: 0.06s
+Presolved: 2137 rows, 950 columns, 7686 nonzeros
+Variable types: 538 continuous, 412 integer (412 binary)
+Found heuristic solution: objective 156010.00830
+
+Root relaxation: objective 1.288566e+05, 620 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+
+[Intermediate branch-and-bound iteration lines omitted.]
+
+Optimize a model with 3338 rows, 1753 columns and 10450 nonzeros (Min)
+Model fingerprint: 0x3700ce46
+Model has 792 linear objective coefficients
+Variable types: 1321 continuous, 432 integer (432 binary)
+Coefficient statistics:
+  Matrix range     [1e-01, 2e+02]
+  Objective range  [1e+00, 1e+06]
+  Bounds range     [1e+00, 3e+02]
+  RHS range        [1e+00, 2e+02]
+
+Presolve removed 1201 rows and 803 columns
+Presolve time: 0.06s
+Presolved: 2137 rows, 950 columns, 7686 nonzeros
+Variable types: 538 continuous, 412 integer (412 binary)
+Found heuristic solution: objective 156010.00830
+
+Root relaxation: objective 1.288566e+05, 620 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 128856.636    0   47 156010.008 128856.636  17.4%     -    0s
+H    0     0                    131399.16966 130813.418  0.45%     -    0s
+     0     0 130813.418    0   63 131399.170 130813.418  0.45%     -    0s
+     0     0 130819.724    0   63 131399.170 130819.724  0.44%     -    0s
+     0     0 130819.731    0   69 131399.170 130819.731  0.44%     -    0s
+     0     0 131228.151    0   52 131399.170 131228.151  0.13%     -    0s
+     0     0 131228.151    0   13 131399.170 131228.151  0.13%     -    0s
+     0     0 131228.151    0   13 131399.170 131228.151  0.13%     -    0s
+     0     0 131285.883    0   13 131399.170 131285.883  0.09%     -    0s
+H    0     0                    131311.27880 131285.883  0.02%     -    0s
+     0     0 131304.123    0   10 131311.279 131304.123  0.01%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  MIR: 22
+  Flow cover: 39
+
+Explored 1 nodes (1698 simplex iterations) in 0.36 seconds (0.17 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 4: 131311 131399 156010 5.92019e+08
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.313112788028e+05, best bound 1.313041231463e+05, gap 0.0054%

@@ -1,0 +1,36 @@
+component,family,label,type,dimension,note,example,SCUC,FR-SCUC,EFRC-SCUC,LFRC-SCUC,MLRC-SCUC,MLFRC-SCUC,MLFRC1-SCUC
+同步机调度,u,"同步机开机状态 u[g,t]",二进制,4×24,在线为1，否则为0,"u[G1,0]",96,96,96,96,96,96,96
+同步机调度,startup,"启动状态 y[g,t]",二进制,4×24,机组启动逻辑,"startup[G1,0]",96,96,96,96,96,96,96
+同步机调度,shutdown,"停机状态 z[g,t]",二进制,4×24,机组停机逻辑,"shutdown[G1,0]",96,96,96,96,96,96,96
+同步机调度,pg,"同步机有功出力 P[g,t]",连续,4×24,MW,"pg[G1,0]",96,96,96,96,96,96,96
+同步机调度,rg,"同步机备用 R[g,t]",连续,4×24,MW,"rg[G1,0]",96,96,96,96,96,96,96
+新能源控制,renew_curtail,"新能源弃电 curt[r,t]",连续,3×24,MW,"renew_curtail[wind_onshore,0]",72,72,72,72,72,72,72
+新能源控制,renew_response,"新能源响应 r_ren[r,t]",连续,3×24,MW；含义沿用当前模型,"renew_response[wind_onshore,0]",72,72,72,72,72,72,72
+新能源控制,renew_inertia_coeff,"风电惯量 m_ren[r,t]",连续,2×24,光伏不含虚拟惯量变量,"renew_inertia_coeff[wind_onshore,0]",48,48,48,48,48,48,48
+储能控制,p_charge,储能充电功率 p_ch[t],连续,24,MW,p_charge[0],24,24,24,24,24,24,24
+储能控制,p_discharge,储能放电功率 p_dis[t],连续,24,MW,p_discharge[0],24,24,24,24,24,24,24
+储能控制,is_charging,充电状态 b_ch[t],二进制,24,储能互斥逻辑,is_charging[0],24,24,24,24,24,24,24
+储能控制,is_discharging,放电状态 b_dis[t],二进制,24,储能互斥逻辑,is_discharging[0],24,24,24,24,24,24,24
+储能控制,energy,储能能量 E[t],连续,24+1,含时域首尾共25个能量状态,energy[0],25,25,25,25,25,25,25
+储能控制,battery_response,储能备用 r_b[t],连续,24,MW,battery_response[0],24,24,24,24,24,24,24
+储能控制,battery_inertia_coeff,储能惯量 m_b[t],连续,24,虚拟惯量系数,battery_inertia_coeff[0],24,24,24,24,24,24,24
+负荷平衡,load_shed,失负荷 load_shed[t],连续,24,MW,load_shed[0],24,24,24,24,24,24,24
+扰动及故障选择,event_loss,"事件功率损失 event_loss[k,t]",连续,7×24,固定扰动仍作为显式变量创建,"event_loss[F1_low_inertia_load_80MW,0]",168,168,168,168,168,168,168
+扰动及故障选择,largest_loss_select,最大机组故障选择,二进制,1×4×24,只针对F7最大在线机组脱网事件,"largest_loss_select[F7_largest_sync_generator_outage,G1,0]",96,96,96,96,96,96,96
+风险及CVaR,slack_rocof,"RoCoF越限松弛 ε[k,t]",连续,7×24,非负松弛,"slack_rocof[F1_low_inertia_load_80MW,0]",168,168,168,168,168,168,168
+风险及CVaR,risk_index,"归一化风险 ell[k,t]",连续,7×24,与RoCoF松弛通过等式关联,"risk_index[F1_low_inertia_load_80MW,0]",168,168,168,168,168,168,168
+风险及CVaR,cvar_zeta,CVaR阈值 ζ[t],连续,24,逐小时阈值变量,cvar_zeta[0],24,24,24,24,24,24,24
+风险及CVaR,cvar_excess,"CVaR超额 q[k,t]",连续,7×24,非负尾部辅助变量,"cvar_excess[F1_low_inertia_load_80MW,0]",168,168,168,168,168,168,168
+10段发电成本,gen_quadratic_cost_pwl,"发电成本上图辅助 θ[g,t]",连续,4×24,每机组每小时1个连续变量，10段不需10个选择变量,"gen_quadratic_cost_pwl[G1,0]",96,96,96,96,96,96,96
+扰动及故障选择,post_loss_online,故障后在线辅助状态,连续,1×4×24,"Gurobi类型为连续[0,1]，由逻辑约束确定","post_loss_online[F7_largest_sync_generator_outage,G1,0]",0,96,96,96,96,96,96
+设备备用不足,emergency_reserve_shortfall,各设备备用不足,连续,8×7×24,四台同步机、三个新能源及一台储能,"emergency_reserve_shortfall[SM1,F1_low_inertia_load_80MW,0]",0,1344,1344,1344,0,1344,1344
+备用MIMO网络,reserve_nn_hidden_value,备用MIMO隐层激活,连续,6×7×24,含48个上下界均为0的固定变量，仍计入原模型规模,power_response_nn_F1_low_inertia_load_80MW_0_h0_0,0,1008,1008,1008,0,1008,1008
+备用MIMO网络,reserve_nn_hidden_binary,备用MIMO隐层ReLU指示,二进制,实际Big-M区间计数,960；符号已确定的48个节点未创建二进制变量,power_response_nn_F1_low_inertia_load_80MW_0_h0_0_binary,0,960,960,960,0,960,960
+备用MIMO网络,reserve_nn_raw_output,备用MIMO原始输出,连续,8×7×24,设备最大上调功率，MW,power_response_nn_F1_low_inertia_load_80MW_0_SM1_raw_MW,0,1344,1344,1344,0,1344,1344
+备用MIMO网络,reserve_nn_nonnegative_output,备用MIMO非负输出,连续,8×7×24,"max(0,原始预测)",power_response_nn_F1_low_inertia_load_80MW_0_SM1_nonnegative_MW,0,1344,1344,1344,0,1344,1344
+备用MIMO网络,reserve_nn_availability_value,备用MIMO可用状态门控,连续,4×7×24,同步机在线/脱网门控；VSM可用状态在当前代码固定1,power_response_nn_F1_low_inertia_load_80MW_0_SM1_available_MW,0,672,672,672,0,672,672
+备用MIMO网络,reserve_nn_output_binary,备用MIMO输出ReLU指示,二进制,实际Big-M区间计数,624；不对已确定符号的输出创建指示变量,power_response_nn_F1_low_inertia_load_80MW_0_SM2_nonnegative_MW_binary,0,624,624,624,0,624,624
+频率网络,frequency_nn_preactivation,频率NN隐层仿射值 z,连续,4×7×24；双隐层为8×7×24,每个隐层神经元一个仿射值变量,local_rocof_qnn_F1_low_inertia_load_80MW_0_l1_z0,0,0,0,672,672,672,1344
+频率网络,frequency_nn_relu_value,频率NN ReLU输出,连续,(4+1)×7×24；双隐层为(8+1)×7×24,包含隐层激活及所选分位数的非负处理,local_rocof_qnn_F1_low_inertia_load_80MW_0_l1_h0_relu,0,0,0,840,840,840,1512
+频率网络,frequency_nn_relu_binary,频率NN ReLU指示,二进制,(4+1)×7×24；双隐层为(8+1)×7×24,仅为当前Big-M边界下实际创建的二进制变量,local_rocof_qnn_F1_low_inertia_load_80MW_0_l1_h0_relu_bin,0,0,0,840,840,840,1512
+频率网络,frequency_nn_raw_output,频率NN五个分位数输出,连续,5×7×24,当前优化使用q=0.5，但代码创建了全部五个输出头,local_rocof_qnn_F1_low_inertia_load_80MW_0_raw_q0.5,0,0,0,840,840,840,840

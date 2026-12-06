@@ -1,0 +1,8 @@
+method,model_type,continuous,binary,nonbinary_integer,total,linear_constraints,quadratic_constraints,quadratic_objective_terms,fixed_bound_continuous,pre_pwl_total,pwl_added_continuous,pwl_added_linear_constraints,invariant_all_six
+SCUC,MILP,1321,432,0,1753,3338,0,0,0,1657,96,960,True
+FR-SCUC,MILP,7129,2016,0,9145,18146,0,0,48,9049,96,960,True
+EFRC-SCUC,MIQCP,7129,2016,0,9145,17978,168,0,48,9049,96,960,True
+LFRC-SCUC,MILP,9481,2856,0,12337,28754,0,0,48,12241,96,960,True
+MLRC-SCUC,MILP,3769,1272,0,5041,14162,0,0,0,4945,96,960,True
+MLFRC-SCUC,MILP,9481,2856,0,12337,28754,0,0,48,12241,96,960,True
+MLFRC1-SCUC,MILP,10825,3528,0,14353,32114,0,0,48,14257,96,960,True

@@ -1,0 +1,58 @@
+[
+  {
+    "method": "SCUC",
+    "id": "scuc",
+    "original_filename": "scuc_optimization_629.py",
+    "original_sha256": "91581befbcee1eb1599b9949f60e4b78f40c08fb6182d9082dc6f680f4f571fc",
+    "solve_function_ast_sha256": "963e0c3f050d696b51bc3e58781506662f568d8e97440cb4791126a1bf9e25e5",
+    "release_module": "frequency_scuc.models.scuc"
+  },
+  {
+    "method": "FR-SCUC",
+    "id": "fr",
+    "original_filename": "FR_scuc_optimization_630.py",
+    "original_sha256": "ae67a2122ea23bc4752ed3eb09fc621e27a35fd3c046072adb684ab3fc0fd09d",
+    "solve_function_ast_sha256": "ec89217f4227a35f98429cfef743c240e97f9fad73c083e8f8fb81cffb87df61",
+    "release_module": "frequency_scuc.models.fr"
+  },
+  {
+    "method": "EFRC-SCUC",
+    "id": "efrc",
+    "original_filename": "EFRC_scuc_optimization_631.py",
+    "original_sha256": "535cabbcbdea8ed6f5b858e287f133c5b67dbdeae9cbc7ca94400e505df26dc0",
+    "solve_function_ast_sha256": "2ec21cfe9d44f6d94911e89efe9d0ff2368c0a1f3b9017190a01188cced9a590",
+    "release_module": "frequency_scuc.models.efrc"
+  },
+  {
+    "method": "LFRC-SCUC",
+    "id": "lfrc",
+    "original_filename": "LFRC_scuc_optimization_701.py",
+    "original_sha256": "3b7ed1033a1d644ef15a27838616d2d891ec039affd5bd5210a7854d1c028541",
+    "solve_function_ast_sha256": "805d40da52ab112d038de1e2c1b27919928a431d6ab9069ae21e4d545a24301c",
+    "release_module": "frequency_scuc.models.lfrc"
+  },
+  {
+    "method": "MLRC-SCUC",
+    "id": "mlrc",
+    "original_filename": "MLRC_scuc_optimization_703.py",
+    "original_sha256": "214636656569806d3446d636879a71dd76b9f65868b35296c7bf1d79e476b7f0",
+    "solve_function_ast_sha256": "451464bcf950bb6dfe87994356704520b20d29f08374c7a8c85c1148e4368087",
+    "release_module": "frequency_scuc.models.mlrc"
+  },
+  {
+    "method": "MLFRC-SCUC",
+    "id": "mlfrc",
+    "original_filename": "MLFRC_scuc_optimization_702.py",
+    "original_sha256": "b7e0dbe55de08bf8efae9e0210200549d52963bf474390ed2db31aed539afdf1",
+    "solve_function_ast_sha256": "8cf37350048ddf8e9645f58b65e8097fc73dd6b41deb0b6933e44291815d423b",
+    "release_module": "frequency_scuc.models.mlfrc"
+  },
+  {
+    "method": "MLFRC1-SCUC",
+    "id": "mlfrc1",
+    "original_filename": "MLFRC_scuc_optimization_702_4_4.py",
+    "original_sha256": "116d8430f60c6dfc139a32ec6265cdbe4733260ad5ec0e6f943d246813ffc066",
+    "solve_function_ast_sha256": "11c9e4d7b8db60583df4f0ffc534b4b897e8edb3e4feb8b61e147a7b2a13565b",
+    "release_module": "frequency_scuc.models.mlfrc1"
+  }
+]

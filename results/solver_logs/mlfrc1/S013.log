@@ -1,0 +1,80 @@
+
+Gurobi 13.0.3 (win64) logging started Tue Dec  1 02:10:47 2026
+
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+TimeLimit  2000
+MIPGap  0.01
+Heuristics  0.2
+MIPFocus  1
+NoRelHeurTime  60
+StartNodeLimit  5000
+LogToConsole  0
+NonConvex  0
+
+Optimize a model with 32114 rows, 14353 columns and 107890 nonzeros (Min)
+Model fingerprint: 0xe49496ae
+Model has 2496 linear objective coefficients
+Variable types: 10825 continuous, 3528 integer (3528 binary)
+Coefficient statistics:
+  Matrix range     [5e-05, 8e+03]
+  Objective range  [1e+00, 1e+06]
+  Bounds range     [2e-01, 3e+02]
+  RHS range        [2e-02, 8e+03]
+
+Warning: Completing partial solution with 3240 unfixed non-continuous variables out of 3528
+User MIP start produced solution with objective 2.38836e+08 (3.68s)
+User MIP start produced solution with objective 2.38836e+08 (3.98s)
+
+[Intermediate branch-and-bound iteration lines omitted.]
+
+ 72878 54369 207393.309  127  193 208491.130 201392.076  3.40%  41.0 1725s
+ 73136 54823 207250.535   50  516 208491.130 201392.129  3.40%  41.0 1737s
+ 73779 55005 203390.822   53  411 208491.130 201394.769  3.40%  41.2 1748s
+ 73973 55315 204233.439   65  379 208491.130 201394.769  3.40%  41.3 1760s
+ 74405 55908 204838.221   78  348 208491.130 201394.769  3.40%  41.4 1773s
+ 75240 55922 206783.897  114  242 208491.130 201395.771  3.40%  41.3 1786s
+H75241 55919                    208490.35894 201395.771  3.40%  41.3 1786s
+H75252 55919                    208490.35426 201395.771  3.40%  41.3 1786s
+ 75254 56419     cutoff  114      208490.354 201395.771  3.40%  41.3 1798s
+ 76047 56697     cutoff  163      208490.354 201398.661  3.40%  41.2 1810s
+ 76460 57063 207945.115   95  297 208490.354 201398.722  3.40%  41.1 1823s
+ 76946 57459 204135.799   58  426 208490.354 201402.292  3.40%  41.1 1838s
+ 77476 57749 206464.022   40  470 208490.354 201407.417  3.40%  41.1 1855s
+ 77880 58249 203983.658   64  395 208490.354 201410.398  3.40%  41.1 1874s
+ 78530 58866 207621.594   73  369 208490.354 201410.792  3.40%  41.1 1893s
+ 79389 59257 207266.335   89  305 208490.354 201413.426  3.39%  41.3 1910s
+ 79951 59901 204071.710   49  435 208490.354 201413.426  3.39%  41.4 1926s
+ 80806 60744 206198.460   29  513 208490.354 201415.412  3.39%  41.4 1942s
+ 81876 60779 205717.836   75  346 208490.354 201419.215  3.39%  41.3 1957s
+ 81911 61223 205748.182   76  345 208490.354 201419.467  3.39%  41.3 1973s
+ 82504 61820 204886.571   67  370 208490.354 201421.754  3.39%  41.2 1987s
+ 83282 62045 203568.687   57  407 208490.354 201423.242  3.39%  41.4 2000s
+
+Cutting planes:
+  Learned: 102
+  Gomory: 48
+  Cover: 243
+  Implied bound: 144
+  Clique: 32
+  MIR: 820
+  StrongCG: 10
+  Flow cover: 662
+  GUB cover: 2
+  Zero half: 1
+  RLT: 354
+  Relax-and-lift: 229
+  PSD: 2
+
+Explored 83523 nodes (3490910 simplex iterations) in 2000.22 seconds (969.44 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 10: 208490 208492 208492 ... 208493
+
+Time limit reached
+Best objective 2.084903542756e+05, best bound 2.014232421385e+05, gap 3.3897%

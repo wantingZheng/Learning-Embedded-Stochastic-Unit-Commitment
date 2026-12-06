@@ -1,0 +1,312 @@
+{
+  "passed": true,
+  "native_builds": 42,
+  "fingerprints_match": true,
+  "bounded_smoke_cases": 7,
+  "smoke_settings": "S006 only, TimeLimit=30, NoRelHeurTime=0; not replacement benchmark timings",
+  "builds": [
+    {
+      "method": "scuc",
+      "scenario": "S006",
+      "fingerprint": "0xe2871a67",
+      "verified": true
+    },
+    {
+      "method": "scuc",
+      "scenario": "S007",
+      "fingerprint": "0x9b6d2afb",
+      "verified": true
+    },
+    {
+      "method": "scuc",
+      "scenario": "S010",
+      "fingerprint": "0xcdb2e335",
+      "verified": true
+    },
+    {
+      "method": "scuc",
+      "scenario": "S011",
+      "fingerprint": "0xb87522e6",
+      "verified": true
+    },
+    {
+      "method": "scuc",
+      "scenario": "S013",
+      "fingerprint": "0x77044b8b",
+      "verified": true
+    },
+    {
+      "method": "scuc",
+      "scenario": "S016",
+      "fingerprint": "0x3700ce46",
+      "verified": true
+    },
+    {
+      "method": "fr",
+      "scenario": "S006",
+      "fingerprint": "0xc78e1be9",
+      "verified": true
+    },
+    {
+      "method": "fr",
+      "scenario": "S007",
+      "fingerprint": "0x20d8b12d",
+      "verified": true
+    },
+    {
+      "method": "fr",
+      "scenario": "S010",
+      "fingerprint": "0x5b85067e",
+      "verified": true
+    },
+    {
+      "method": "fr",
+      "scenario": "S011",
+      "fingerprint": "0x425845a7",
+      "verified": true
+    },
+    {
+      "method": "fr",
+      "scenario": "S013",
+      "fingerprint": "0x58be21f9",
+      "verified": true
+    },
+    {
+      "method": "fr",
+      "scenario": "S016",
+      "fingerprint": "0x6d605f6c",
+      "verified": true
+    },
+    {
+      "method": "efrc",
+      "scenario": "S006",
+      "fingerprint": "0x86491359",
+      "verified": true
+    },
+    {
+      "method": "efrc",
+      "scenario": "S007",
+      "fingerprint": "0xdacb1ebf",
+      "verified": true
+    },
+    {
+      "method": "efrc",
+      "scenario": "S010",
+      "fingerprint": "0xfdca97b4",
+      "verified": true
+    },
+    {
+      "method": "efrc",
+      "scenario": "S011",
+      "fingerprint": "0xcbde2807",
+      "verified": true
+    },
+    {
+      "method": "efrc",
+      "scenario": "S013",
+      "fingerprint": "0x0613a86d",
+      "verified": true
+    },
+    {
+      "method": "efrc",
+      "scenario": "S016",
+      "fingerprint": "0xb0f1c4a6",
+      "verified": true
+    },
+    {
+      "method": "lfrc",
+      "scenario": "S006",
+      "fingerprint": "0x527b854e",
+      "verified": true
+    },
+    {
+      "method": "lfrc",
+      "scenario": "S007",
+      "fingerprint": "0xf3ddb025",
+      "verified": true
+    },
+    {
+      "method": "lfrc",
+      "scenario": "S010",
+      "fingerprint": "0xac088a4a",
+      "verified": true
+    },
+    {
+      "method": "lfrc",
+      "scenario": "S011",
+      "fingerprint": "0xedf1331c",
+      "verified": true
+    },
+    {
+      "method": "lfrc",
+      "scenario": "S013",
+      "fingerprint": "0x9377d96c",
+      "verified": true
+    },
+    {
+      "method": "lfrc",
+      "scenario": "S016",
+      "fingerprint": "0xf8b9795d",
+      "verified": true
+    },
+    {
+      "method": "mlrc",
+      "scenario": "S006",
+      "fingerprint": "0xcd8831df",
+      "verified": true
+    },
+    {
+      "method": "mlrc",
+      "scenario": "S007",
+      "fingerprint": "0x39abcbab",
+      "verified": true
+    },
+    {
+      "method": "mlrc",
+      "scenario": "S010",
+      "fingerprint": "0x4d199145",
+      "verified": true
+    },
+    {
+      "method": "mlrc",
+      "scenario": "S011",
+      "fingerprint": "0xb026eea2",
+      "verified": true
+    },
+    {
+      "method": "mlrc",
+      "scenario": "S013",
+      "fingerprint": "0x919d580a",
+      "verified": true
+    },
+    {
+      "method": "mlrc",
+      "scenario": "S016",
+      "fingerprint": "0x754f7df0",
+      "verified": true
+    },
+    {
+      "method": "mlfrc",
+      "scenario": "S006",
+      "fingerprint": "0x8c9231f6",
+      "verified": true
+    },
+    {
+      "method": "mlfrc",
+      "scenario": "S007",
+      "fingerprint": "0x0cf11a21",
+      "verified": true
+    },
+    {
+      "method": "mlfrc",
+      "scenario": "S010",
+      "fingerprint": "0xa6611542",
+      "verified": true
+    },
+    {
+      "method": "mlfrc",
+      "scenario": "S011",
+      "fingerprint": "0xe804d522",
+      "verified": true
+    },
+    {
+      "method": "mlfrc",
+      "scenario": "S013",
+      "fingerprint": "0x8aecb1e4",
+      "verified": true
+    },
+    {
+      "method": "mlfrc",
+      "scenario": "S016",
+      "fingerprint": "0x3c5efcc8",
+      "verified": true
+    },
+    {
+      "method": "mlfrc1",
+      "scenario": "S006",
+      "fingerprint": "0x88e670ab",
+      "verified": true
+    },
+    {
+      "method": "mlfrc1",
+      "scenario": "S007",
+      "fingerprint": "0x1c22c7a0",
+      "verified": true
+    },
+    {
+      "method": "mlfrc1",
+      "scenario": "S010",
+      "fingerprint": "0x8ddeeae3",
+      "verified": true
+    },
+    {
+      "method": "mlfrc1",
+      "scenario": "S011",
+      "fingerprint": "0x07c6d025",
+      "verified": true
+    },
+    {
+      "method": "mlfrc1",
+      "scenario": "S013",
+      "fingerprint": "0xe49496ae",
+      "verified": true
+    },
+    {
+      "method": "mlfrc1",
+      "scenario": "S016",
+      "fingerprint": "0x1262eaee",
+      "verified": true
+    }
+  ],
+  "smoke": [
+    {
+      "method": "scuc",
+      "status": "OPTIMAL",
+      "sol_count": 6,
+      "rows": 24,
+      "seconds": 1.4173977375030518
+    },
+    {
+      "method": "fr",
+      "status": "OPTIMAL",
+      "sol_count": 2,
+      "rows": 24,
+      "seconds": 2.228099822998047
+    },
+    {
+      "method": "efrc",
+      "status": "OPTIMAL",
+      "sol_count": 5,
+      "rows": 24,
+      "seconds": 9.733529567718506
+    },
+    {
+      "method": "lfrc",
+      "status": "OPTIMAL",
+      "sol_count": 7,
+      "rows": 24,
+      "seconds": 6.365212678909302
+    },
+    {
+      "method": "mlrc",
+      "status": "OPTIMAL",
+      "sol_count": 2,
+      "rows": 24,
+      "seconds": 0.7350459098815918
+    },
+    {
+      "method": "mlfrc",
+      "status": "OPTIMAL",
+      "sol_count": 3,
+      "rows": 24,
+      "seconds": 4.162243843078613
+    },
+    {
+      "method": "mlfrc1",
+      "status": "TIME_LIMIT",
+      "sol_count": 10,
+      "rows": 24,
+      "seconds": 30.17405414581299
+    }
+  ]
+}

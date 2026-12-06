@@ -1,0 +1,254 @@
+[
+  {
+    "method": "SCUC",
+    "scenario": "S006",
+    "original_log_sha256": "168bb32970b32faf435ed12307057693a99a3ec5079a4360fb2449091f61a7f0",
+    "excerpt": "results/solver_logs/scuc/S006.log"
+  },
+  {
+    "method": "SCUC",
+    "scenario": "S007",
+    "original_log_sha256": "8c614855bfff7c23ac94ea660ad330c8e8c1a40adb8b84b488b48d9a4ad55fa6",
+    "excerpt": "results/solver_logs/scuc/S007.log"
+  },
+  {
+    "method": "SCUC",
+    "scenario": "S010",
+    "original_log_sha256": "e047a5d37bc315abd0eb0a2b75c78f10c334a4a288a06e2e3af33003d416db4c",
+    "excerpt": "results/solver_logs/scuc/S010.log"
+  },
+  {
+    "method": "SCUC",
+    "scenario": "S011",
+    "original_log_sha256": "94e642706c6eec6540cc6ab7e2a327cea2eb34e82e04c04728471b3d1c69e7a1",
+    "excerpt": "results/solver_logs/scuc/S011.log"
+  },
+  {
+    "method": "SCUC",
+    "scenario": "S013",
+    "original_log_sha256": "616c94e6c5baee877010fd5a2ae428fef01075079952ad0235df4b7c488f3168",
+    "excerpt": "results/solver_logs/scuc/S013.log"
+  },
+  {
+    "method": "SCUC",
+    "scenario": "S016",
+    "original_log_sha256": "c42d2cdf65019b755be1040c1446a9e49d2069495857c59e463ef167c47e7be9",
+    "excerpt": "results/solver_logs/scuc/S016.log"
+  },
+  {
+    "method": "FR-SCUC",
+    "scenario": "S006",
+    "original_log_sha256": "7e03a1e6f316d40e20f4b89f9a62f7c2a4c0830e9c7d6a8f715e9b850464dd6b",
+    "excerpt": "results/solver_logs/fr/S006.log"
+  },
+  {
+    "method": "FR-SCUC",
+    "scenario": "S007",
+    "original_log_sha256": "1b506a6d464dc7cdfeab1424e7761172de7211c9157ab5ed6b634ed2d67d4e54",
+    "excerpt": "results/solver_logs/fr/S007.log"
+  },
+  {
+    "method": "FR-SCUC",
+    "scenario": "S010",
+    "original_log_sha256": "7e584582aeacfb627ed8420c6a008ff5e894c7f8ba4ad8785e7c48d493753902",
+    "excerpt": "results/solver_logs/fr/S010.log"
+  },
+  {
+    "method": "FR-SCUC",
+    "scenario": "S011",
+    "original_log_sha256": "7cb5032788d3c132506e99c65326abb4fa31f67b18199187b93b28a921aa58d8",
+    "excerpt": "results/solver_logs/fr/S011.log"
+  },
+  {
+    "method": "FR-SCUC",
+    "scenario": "S013",
+    "original_log_sha256": "9b7f987ef2e7041473be54e921b1e83f83c93e7b6bc7f0e1cc3f4d1704301513",
+    "excerpt": "results/solver_logs/fr/S013.log"
+  },
+  {
+    "method": "FR-SCUC",
+    "scenario": "S016",
+    "original_log_sha256": "885a6d96be515d98f22a7cb9d0c6d59410292081de4448ed6edb63791df868f2",
+    "excerpt": "results/solver_logs/fr/S016.log"
+  },
+  {
+    "method": "EFRC-SCUC",
+    "scenario": "S006",
+    "original_log_sha256": "0a15f79f857d5af842dfcc4bba5e79251bf529d81835545a39c228407a93c957",
+    "excerpt": "results/solver_logs/efrc/S006.log"
+  },
+  {
+    "method": "EFRC-SCUC",
+    "scenario": "S007",
+    "original_log_sha256": "13d0e7202e6249ee517b5881a814b41819ff66d04303cbeb2c6d53490a1f9ada",
+    "excerpt": "results/solver_logs/efrc/S007.log"
+  },
+  {
+    "method": "EFRC-SCUC",
+    "scenario": "S010",
+    "original_log_sha256": "6bd4c98d9bb0f32ff076b3d4b2aef9044703ddef962b28773a116e9a109367a2",
+    "excerpt": "results/solver_logs/efrc/S010.log"
+  },
+  {
+    "method": "EFRC-SCUC",
+    "scenario": "S011",
+    "original_log_sha256": "7c1c78f758cbb9285c500a99035500f3a85f29880ceb03c109111aa0c0bfdb64",
+    "excerpt": "results/solver_logs/efrc/S011.log"
+  },
+  {
+    "method": "EFRC-SCUC",
+    "scenario": "S013",
+    "original_log_sha256": "7721d16c7ee8732f604c472b14a7379e70ee4ecf23a664d0755e84281360bb50",
+    "excerpt": "results/solver_logs/efrc/S013.log"
+  },
+  {
+    "method": "EFRC-SCUC",
+    "scenario": "S016",
+    "original_log_sha256": "ec367f3783cc1df4bfee14b55af3e669896fc5ce902bd96e50051fcd2ab0643c",
+    "excerpt": "results/solver_logs/efrc/S016.log"
+  },
+  {
+    "method": "LFRC-SCUC",
+    "scenario": "S006",
+    "original_log_sha256": "bf35f601ab7e5adbd3a18d2e88ea21728dd59f47c8e7fbcd30c7bf464e444731",
+    "excerpt": "results/solver_logs/lfrc/S006.log"
+  },
+  {
+    "method": "LFRC-SCUC",
+    "scenario": "S007",
+    "original_log_sha256": "0e319f27bc56f57ad842f49cfbfa58ffc1b487f9e555a97dd44f4851e1d1b3f9",
+    "excerpt": "results/solver_logs/lfrc/S007.log"
+  },
+  {
+    "method": "LFRC-SCUC",
+    "scenario": "S010",
+    "original_log_sha256": "56f0a795858500df08b188f70f88a50541b42cf4e5b92d5ae45b355b5277f243",
+    "excerpt": "results/solver_logs/lfrc/S010.log"
+  },
+  {
+    "method": "LFRC-SCUC",
+    "scenario": "S011",
+    "original_log_sha256": "f918bb088d898f1dd4887a9062694c76ff5d5b277106239fa18e6128edf5093d",
+    "excerpt": "results/solver_logs/lfrc/S011.log"
+  },
+  {
+    "method": "LFRC-SCUC",
+    "scenario": "S013",
+    "original_log_sha256": "e7dc599e2423c22525c20a69097fa45026c601cca7364c2da19c1c3659f8e7a9",
+    "excerpt": "results/solver_logs/lfrc/S013.log"
+  },
+  {
+    "method": "LFRC-SCUC",
+    "scenario": "S016",
+    "original_log_sha256": "e9bc8e0895b544f549d728eec32108894a016251de27c74581652dd49ed577e3",
+    "excerpt": "results/solver_logs/lfrc/S016.log"
+  },
+  {
+    "method": "MLRC-SCUC",
+    "scenario": "S006",
+    "original_log_sha256": "13b8dc9b1e0641b54a4839475a89e9603d4bbbfb280d365287e4759ab1dd76bc",
+    "excerpt": "results/solver_logs/mlrc/S006.log"
+  },
+  {
+    "method": "MLRC-SCUC",
+    "scenario": "S007",
+    "original_log_sha256": "adf66d723309d918d69803730b970b1a3dd14c4d0879b69ed8d8fdfdb5399054",
+    "excerpt": "results/solver_logs/mlrc/S007.log"
+  },
+  {
+    "method": "MLRC-SCUC",
+    "scenario": "S010",
+    "original_log_sha256": "bbecd84b082340fc4eea1ae366b5ea43a11712d1bec6ee92f09eb2d78c9bdb1a",
+    "excerpt": "results/solver_logs/mlrc/S010.log"
+  },
+  {
+    "method": "MLRC-SCUC",
+    "scenario": "S011",
+    "original_log_sha256": "e99cdbbee792833ab1c7e885ce615591fb8a202883b8e4dbf3775bb8f0cadc88",
+    "excerpt": "results/solver_logs/mlrc/S011.log"
+  },
+  {
+    "method": "MLRC-SCUC",
+    "scenario": "S013",
+    "original_log_sha256": "16c05221ee7bddafca0c3dcd9229af93a30fd0e175b2e89a80212146f70d80a0",
+    "excerpt": "results/solver_logs/mlrc/S013.log"
+  },
+  {
+    "method": "MLRC-SCUC",
+    "scenario": "S016",
+    "original_log_sha256": "32e15c22fc4f01947a838d441ac6a6e092c3f4707908fa666cdbeb83ea384c15",
+    "excerpt": "results/solver_logs/mlrc/S016.log"
+  },
+  {
+    "method": "MLFRC-SCUC",
+    "scenario": "S006",
+    "original_log_sha256": "bb6bd201350fea7512b200434fa60bf700eed4ca9e7e2b03bde998f486be62b8",
+    "excerpt": "results/solver_logs/mlfrc/S006.log"
+  },
+  {
+    "method": "MLFRC-SCUC",
+    "scenario": "S007",
+    "original_log_sha256": "5542e02c1430595c4643587121c03fa838fc43ecd5db3216190b79d9799231d2",
+    "excerpt": "results/solver_logs/mlfrc/S007.log"
+  },
+  {
+    "method": "MLFRC-SCUC",
+    "scenario": "S010",
+    "original_log_sha256": "daba360b1901edd8f56d204ad14d7695e6ba38535c89413c08cf42c13a8da646",
+    "excerpt": "results/solver_logs/mlfrc/S010.log"
+  },
+  {
+    "method": "MLFRC-SCUC",
+    "scenario": "S011",
+    "original_log_sha256": "d776bc1cdce813240ff2c8c7d554b48db5ee4bdf0e69652cdbf68e8294dc3ccd",
+    "excerpt": "results/solver_logs/mlfrc/S011.log"
+  },
+  {
+    "method": "MLFRC-SCUC",
+    "scenario": "S013",
+    "original_log_sha256": "1fd0b3bdb95d012d41f2134f89120362337c96b13cedc701cc9fb4c830b02f2b",
+    "excerpt": "results/solver_logs/mlfrc/S013.log"
+  },
+  {
+    "method": "MLFRC-SCUC",
+    "scenario": "S016",
+    "original_log_sha256": "a06050edc4ee6f3de6c1cdc3d35c1e866a083eef33d8ad056ec9ed4db7baa72e",
+    "excerpt": "results/solver_logs/mlfrc/S016.log"
+  },
+  {
+    "method": "MLFRC1-SCUC",
+    "scenario": "S006",
+    "original_log_sha256": "5f190e4bd304cbbe87f1c548efd0928a67baa314cb8b7be5e0dafaf5dc09e76a",
+    "excerpt": "results/solver_logs/mlfrc1/S006.log"
+  },
+  {
+    "method": "MLFRC1-SCUC",
+    "scenario": "S007",
+    "original_log_sha256": "9aabf98536ee9b1abc9db4cd5ab2f4097102b96c8dc3fc3f802a7f952e50e982",
+    "excerpt": "results/solver_logs/mlfrc1/S007.log"
+  },
+  {
+    "method": "MLFRC1-SCUC",
+    "scenario": "S010",
+    "original_log_sha256": "b362845a5b3435bced740869835a39a26a7e663691d2fae701b2d4754a7c65d4",
+    "excerpt": "results/solver_logs/mlfrc1/S010.log"
+  },
+  {
+    "method": "MLFRC1-SCUC",
+    "scenario": "S011",
+    "original_log_sha256": "f81617a9c98afabf1db1f20fff74bbd5da0b3f14057efae5d4345b6b3414d867",
+    "excerpt": "results/solver_logs/mlfrc1/S011.log"
+  },
+  {
+    "method": "MLFRC1-SCUC",
+    "scenario": "S013",
+    "original_log_sha256": "223fe4dab44c53063ff8dc96a92dc47dcbb334a91b5bb5d79f459f527f6f4083",
+    "excerpt": "results/solver_logs/mlfrc1/S013.log"
+  },
+  {
+    "method": "MLFRC1-SCUC",
+    "scenario": "S016",
+    "original_log_sha256": "535307ea704432414cbc90586964bb07dc935de0a28b89958f43f783724cd858",
+    "excerpt": "results/solver_logs/mlfrc1/S016.log"
+  }
+]
